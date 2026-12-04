@@ -36,3 +36,14 @@ class ArbolBinario:
             return self.buscarFunc(root.left, id_producto)
 
         return self.buscarFunc(root.right, id_producto)
+
+    def obtener_productos(self):
+        resultado = []
+        self.in_order(self.root, resultado)
+        return resultado
+
+    def in_order(self, nodo, resultado):
+        if nodo is not None:
+            self.in_order(nodo.left, resultado)
+            resultado.append(nodo.producto)
+            self.in_order(nodo.right, resultado)

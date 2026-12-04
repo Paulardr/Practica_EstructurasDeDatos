@@ -7,7 +7,7 @@ def serializar_producto(producto):
         "marca": producto.marca,
         "descripcion": producto.descripcion,
         "precio": producto.precio,
-        "beneficio": producto.beneficio,
+        "peso": producto.peso,
         "color": producto.color
     }
 
@@ -18,6 +18,6 @@ def deserializar_producto(datos):
         datos["marca"],
         datos["descripcion"],
         datos["precio"],
-        datos["beneficio"],
+        datos["peso"],
         datos["color"]
     )
