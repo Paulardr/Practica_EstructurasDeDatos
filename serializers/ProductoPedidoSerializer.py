@@ -9,6 +9,6 @@ def serializar_producto_pedido(producto_pedido):
     }
 
 
-def deserializar_producto_pedido(datos):
+def deserializar_producto_pedido(datos, producto):
 
-    return ProductoPedido (deserializar_producto(datos["producto"]), datos["cantidad"])
+    return ProductoPedido(producto, datos["cantidad"])

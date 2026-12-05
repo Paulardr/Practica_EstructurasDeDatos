@@ -2,6 +2,7 @@ from models.Pedido import Pedido
 from serializers.ProductoPedidoSerializer import serializar_producto_pedido, deserializar_producto_pedido
 
 def serializar_pedido(pedido):
+
     return {
         "id_pedido": pedido.id_pedido,
         "nombre_usuario": pedido.nombre_usuario,
@@ -13,16 +14,13 @@ def serializar_pedido(pedido):
     }
 
 
-def deserializar_pedido(datos):
+def deserializar_pedido(datos, productos_pedido):
     pedido = Pedido(
         datos["id_pedido"],
         datos["nombre_usuario"],
         datos["fecha"]
     )
 
-    pedido.productos_pedido = [
-        deserializar_producto_pedido(producto_pedido)
-        for producto_pedido in datos["productos_pedido"]
-    ]
+    pedido.productos_pedido = productos_pedido
 
     return pedido
