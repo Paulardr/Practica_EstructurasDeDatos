@@ -13,8 +13,8 @@ def preparar_productos_pedido(datos_pedido):
         if producto is None:
             raise LookupError ( f"No existe el producto con identificador {datos_producto["id_producto"]}")
 
-        productos_pedido = deserializar_producto_pedido(datos_producto, producto)
-        productos_pedido.append(productos_pedido)
+        producto_pedido = deserializar_producto_pedido(datos_producto, producto)
+        productos_pedido.append(producto_pedido)
 
     return productos_pedido
 

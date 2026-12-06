@@ -1,0 +1,51 @@
+[
+    {
+        "id_pedido": 10,
+        "nombre_usuario": "Paula",
+        "fecha": "2026-12-06",
+        "productos_pedido": [
+            {
+                "id_producto": 10,
+                "cantidad": 3
+            },
+            {
+                "id_producto": 15,
+                "cantidad": 1
+            },
+            {
+                "id_producto": 7,
+                "cantidad": 2
+            }
+        ]
+    },
+    {
+        "id_pedido": 5,
+        "nombre_usuario": "David",
+        "fecha": "2026-12-06",
+        "productos_pedido": [
+            {
+                "id_producto": 15,
+                "cantidad": 2
+            }
+        ]
+    },
+    {
+        "id_pedido": 3,
+        "nombre_usuario": "Carol",
+        "fecha": "2026-12-04",
+        "productos_pedido": [
+            {
+                "id_producto": 10,
+                "cantidad": 2
+            },
+            {
+                "id_producto": 15,
+                "cantidad": 1
+            },
+            {
+                "id_producto": 5,
+                "cantidad": 3
+            }
+        ]
+    }
+]

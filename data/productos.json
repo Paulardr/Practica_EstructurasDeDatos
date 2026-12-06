@@ -1,0 +1,47 @@
+[
+    {
+        "id_producto": 10,
+        "nombre": "Teclado",
+        "marca": "Logitech",
+        "descripcion": "Teclado inalambrico",
+        "precio": 50.99,
+        "peso": 0.75,
+        "color": "Negro"
+    },
+    {
+        "id_producto": 5,
+        "nombre": "Raton",
+        "marca": "Logitech",
+        "descripcion": "Ratón inalambrico ergonomico",
+        "precio": 29.99,
+        "peso": 0.12,
+        "color": "Blanco"
+    },
+    {
+        "id_producto": 3,
+        "nombre": "Auriculares",
+        "marca": "Sony",
+        "descripcion": "Auriculares con cancelacion de ruido",
+        "precio": 89.99,
+        "peso": 0.25,
+        "color": "Rojo"
+    },
+    {
+        "id_producto": 7,
+        "nombre": "Altavoces",
+        "marca": "JBL",
+        "descripcion": "Altavoces con conexion Bluetooth",
+        "precio": 80,
+        "peso": 1.5,
+        "color": "Negro"
+    },
+    {
+        "id_producto": 15,
+        "nombre": "Monitor",
+        "marca": "Samsung",
+        "descripcion": "Monitor de 24 pulgadas",
+        "precio": 199.99,
+        "peso": 4.5,
+        "color": "Negro"
+    }
+]
