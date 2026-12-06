@@ -47,3 +47,14 @@ class ArbolBinario:
             self.in_order(nodo.left, resultado)
             resultado.append(nodo.producto)
             self.in_order(nodo.right, resultado)
+
+    def obtener_productos_preorder(self):
+        resultado = []
+        self.pre_order(self.root, resultado)
+        return resultado
+
+    def pre_order(self, nodo, resultado):
+        if nodo is not None:
+            resultado.append(nodo.producto)
+            self.pre_order(nodo.left, resultado)
+            self.pre_order(nodo.right, resultado)

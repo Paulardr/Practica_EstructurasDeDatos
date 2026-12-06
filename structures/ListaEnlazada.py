@@ -38,6 +38,7 @@ class ListaEnlazada:
 
         while actual is not None:
             pedidos.append(actual.pedido)
+            actual = actual.next
 
         return pedidos
 
